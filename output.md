@@ -97,7 +97,7 @@ description: OSINT CTF、機械学習、個人開発についての技術ブロ�
 6. 2019/11/11 [CycleGANで顔写真をアニメ調に変換する](https://www2.slideshare.net/meownoisy/cyclegan-192304094)
 
 ### その他の機械学習に関するアウトプット
-
+1. 2026/12/06 [【論文メモ】Describing Differences in Image Sets with Natural Language](https://meow-memow.hatenablog.com/entry/2026/12/06/195931)
 1. 2026/09/23 [【論文メモ】Anything in Any Scene: Photorealistic Video Object Insertion](https://meow-memow.hatenablog.com/entry/2026/09/23/105033)
 1. 2026/08/22 [【論文メモ】Mission: Impossible - Image Based Geolocation with Large Vision Language Models](https://meow-memow.hatenablog.com/entry/2026/08/22/181705)
 1. 2020/12/29 [PyTorchのnn.ConvTranspose2dに与えるパラメータは畳み込みから逆算して考える](https://meow-memow.hatenablog.com/entry/2020/12/29/160019)
